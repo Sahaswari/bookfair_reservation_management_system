@@ -5,8 +5,6 @@
 # ============================================================================
 # Environment Variables
 # ============================================================================
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -60,7 +58,6 @@ out/
 bin/
 
 # VS Code
-.vscode/
 *.code-workspace
 .history/
 
@@ -151,3 +148,4 @@ test-results/
 *.jks
 secrets/
 credentials/
+config.bat
